@@ -1,0 +1,51 @@
+# ----------------------
+# Laravel
+# ----------------------
+/vendor
+/node_modules
+/public/storage
+/storage/*.key
+
+# Ignore everything in storage/framework except .gitignore and folders
+/storage/framework/*
+!/storage/framework/.gitignore
+!/storage/framework/cache/
+!/storage/framework/sessions/
+!/storage/framework/views/
+
+# Ignore everything inside the special folders except .gitignore
+/storage/framework/cache/*
+!/storage/framework/cache/.gitignore
+/storage/framework/sessions/*
+!/storage/framework/sessions/.gitignore
+/storage/framework/views/*
+!/storage/framework/views/.gitignore
+
+/bootstrap/cache/*
+!.gitignore
+/.env
+Homestead.yaml
+Homestead.json
+/.vagrant
+
+# ----------------------
+# OS & Editor
+# ----------------------
+.DS_Store
+Thumbs.db
+*.log
+/.idea
+/.vscode
+
+# ----------------------
+# File besar (gunakan Git LFS)
+# ----------------------
+*.mp4
+*.zip
+
+# ----------------------
+# Optional: cache / temp
+# ----------------------
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
